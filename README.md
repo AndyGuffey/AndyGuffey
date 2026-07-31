@@ -5,8 +5,7 @@
 ###
 
 <p align="left">
-Full Stack Developer with a business background — I bridge complex operational 
-workflows with modern technical solutions.
+Full Stack Developer with a business background
 
 - Full Stack Development Diploma @ Mission Ready
 - Currently studying a Postgraduate Diploma in AI Product Engineering 
